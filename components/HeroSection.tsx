@@ -21,7 +21,7 @@ export function HeroSection() {
             className="mb-6 inline-flex flex-wrap items-center gap-2 rounded-full bg-[var(--surface)] py-1.5 pl-1.5 pr-4 text-xs sm:text-[13px] font-medium text-[var(--ink-secondary)] transition-colors hover:bg-[var(--surface2)]"
           >
             <span className="rounded-full bg-[var(--sage-strong)] px-2.5 py-0.5 text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.08em] text-white">
-              Health Connect
+              Live on Google Play
             </span>
             <span>Strictly on-device fitness &amp; wellbeing</span>
             <ArrowRight className="h-3.5 w-3.5 text-[var(--terracotta)]" aria-hidden="true" />
@@ -44,32 +44,32 @@ export function HeroSection() {
           {/* CTAs */}
           <div className="mt-8 flex flex-wrap gap-3 sm:items-center">
             <a
-              href="#beta"
-              className="squircle-button inline-flex min-h-12 sm:min-h-14 items-center justify-center gap-2 bg-[var(--terracotta)] hover:bg-[var(--terracotta-hover)] text-white px-7 text-sm sm:text-base font-semibold transition-transform"
-            >
-              <span>Join the Beta</span>
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </a>
-            <a
               href="https://play.google.com/store/apps/details?id=com.amit.thrivefold"
               target="_blank"
               rel="noopener noreferrer"
-              className="squircle-button inline-flex min-h-12 sm:min-h-14 items-center justify-center gap-2 bg-stone-900 hover:bg-black text-white px-6 text-sm sm:text-base font-semibold transition-colors"
+              className="squircle-button inline-flex min-h-12 sm:min-h-14 items-center justify-center gap-2 bg-[var(--terracotta)] hover:bg-[var(--terracotta-hover)] text-white px-7 text-sm sm:text-base font-semibold transition-transform"
             >
-              <span>Google Play</span>
+              <span>Get it on Google Play</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
             <a
               href="/download"
+              className="squircle-button inline-flex min-h-12 sm:min-h-14 items-center justify-center gap-2 bg-stone-900 hover:bg-black text-white px-6 text-sm sm:text-base font-semibold transition-colors"
+            >
+              <span>Download &amp; Specs</span>
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </a>
+            <a
+              href="#beta"
               className="squircle-button inline-flex min-h-12 sm:min-h-14 items-center justify-center gap-2 bg-stone-100 hover:bg-stone-200 text-[var(--ink)] px-5 text-sm sm:text-base font-semibold transition-colors"
             >
-              <span>Download APK</span>
+              <span>Early Access Beta</span>
             </a>
             <a
               href="#ecosystem"
               className="squircle-button inline-flex min-h-12 sm:min-h-14 items-center justify-center gap-2 bg-[var(--surface2)] text-[var(--ink)] px-5 text-sm sm:text-base font-medium transition-colors hover:bg-white"
             >
-              <span>All 10 Apps &amp; Betas</span>
+              <span>All 10 Apps</span>
               <ArrowRight className="h-4 w-4 rotate-90" aria-hidden="true" />
             </a>
           </div>

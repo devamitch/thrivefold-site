@@ -225,10 +225,12 @@ export function ScreensGallery() {
 
           <div className="pt-4 flex items-center gap-4">
             <a
-              href="#beta"
+              href="https://play.google.com/store/apps/details?id=com.amit.thrivefold"
+              target="_blank"
+              rel="noopener noreferrer"
               className="squircle-button inline-flex items-center gap-2 bg-[var(--terracotta)] hover:bg-[var(--terracotta-hover)] text-white px-6 py-3 text-sm font-semibold transition-colors"
             >
-              <span>Test in Android Beta</span>
+              <span>Get it on Google Play</span>
             </a>
             <a
               href="#health-connect"

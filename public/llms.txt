@@ -1,6 +1,7 @@
 # Thrivefold: Mindful Health, On-Device Pose Tracking and Vitality Companion
 
 > Production Site: https://thrivefold.devamit.co.in
+> Google Play (Live): https://play.google.com/store/apps/details?id=com.amit.thrivefold
 > AnvayKosh Ecosystem Application: com.amit.thrivefold
 > Systems Architect: Amit Chakraborty (https://amitchakraborty.dev)
 

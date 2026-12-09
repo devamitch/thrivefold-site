@@ -1,6 +1,6 @@
 # Thrivefold
 
-> Thrivefold is a private health and wellbeing app for iOS and Android, currently in beta.
+> Thrivefold is a private health and wellbeing app for Android (now live on Google Play: https://play.google.com/store/apps/details?id=com.amit.thrivefold) and in development for iOS.
 > Website: https://thrivefold.devamit.co.in
 > Made by Amit Dev Labs (https://devamit.co.in)
 

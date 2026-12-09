@@ -138,15 +138,24 @@ export default function BetaPage() {
 
           {/* Page Heading & Direct Answer */}
           <header className="text-left space-y-4">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-[var(--terracotta-subtle)] text-[var(--terracotta-strong)]">
-              <span>Closed Testing Program Enrollment</span>
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-[var(--sage-subtle,#e8efe7)] text-[var(--sage-strong,#3f5e41)]">
+              <span>Now Live on Google Play Production</span>
             </span>
             <h1 className="font-serif text-3xl sm:text-5xl font-medium tracking-tight text-[var(--ink)] leading-tight">
-              Join the Android Closed Beta: <br />
-              <span className="italic text-[var(--terracotta)]">Step-by-Step Google Play Setup</span>
+              Thrivefold Is Live — <br />
+              <span className="italic text-[var(--terracotta)]">Plus Early Access Beta</span>
             </h1>
             <p className="max-w-3xl text-base sm:text-lg text-[var(--ink-secondary)] leading-relaxed">
-              Thrivefold is distributed through Google Play closed testing to validate on-device machine learning and local Health Connect synchronization across diverse Android devices. Follow the three standard steps below to enroll your account and install the app.
+              Thrivefold is now publicly published on Google Play! You can{' '}
+              <a
+                href={siteConfig.playStoreUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-[var(--terracotta)] underline underline-offset-4"
+              >
+                install directly from Google Play
+              </a>{' '}
+              with no tester group required. If you also want early access to upcoming pre-release builds, follow the optional 3-step beta enrollment below.
             </p>
           </header>
 

@@ -15,9 +15,9 @@ import { EcosystemDirectorySection } from '@/components/EcosystemDirectorySectio
 import { siteConfig } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Download Thrivefold Android APK & Google Play Beta',
+  title: 'Download Thrivefold on Google Play & Android APK',
   description:
-    'Download Thrivefold for Android. Direct APK download or Google Play closed beta access. On-device pose coaching, Health Connect sync, and hardware encryption.',
+    'Download Thrivefold for Android — now live on Google Play! On-device pose coaching, Health Connect sync, local AI, and hardware Keystore encryption.',
   alternates: {
     canonical: `${siteConfig.url}/download`,
   },
@@ -33,18 +33,18 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'Download Thrivefold Android APK & Google Play Beta',
+    title: 'Download Thrivefold on Google Play & Android APK',
     description:
-      'Download Thrivefold for Android. Direct APK download or Google Play closed beta access with zero telemetry and on-device machine learning.',
+      'Download Thrivefold for Android — now live on Google Play with zero telemetry and on-device machine learning.',
     url: `${siteConfig.url}/download`,
     siteName: 'Thrivefold',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Download Thrivefold Android APK & Google Play Beta',
+    title: 'Download Thrivefold on Google Play & Android APK',
     description:
-      'Download Thrivefold for Android. Direct APK download or Google Play closed beta access with zero telemetry.',
+      'Download Thrivefold for Android — now live on Google Play with zero telemetry.',
   },
 }
 
@@ -61,12 +61,12 @@ const TECHNICAL_SPECS = [
 
 const DOWNLOAD_METHODS = [
   {
-    channel: 'Google Play Store Closed Beta',
-    distribution: 'Google Play Testing Track',
-    targetAudience: 'Users wanting automated background updates and Google Play Protect verification.',
-    verification: 'Signed with official AnvayKosh production key and scanned by Play Protect.',
+    channel: 'Google Play Store (Live Production)',
+    distribution: 'Google Play Production Track',
+    targetAudience: 'All Android users wanting one-tap install, automated updates, and Google Play Protect verification.',
+    verification: 'Signed with official AnvayKosh production key and verified on Google Play.',
     url: siteConfig.playStoreUrl,
-    actionText: 'Install via Google Play',
+    actionText: 'Install on Google Play',
   },
   {
     channel: 'Direct Release APK',
@@ -92,8 +92,8 @@ export default function DownloadPage() {
     },
     description:
       'Thrivefold is a private health and wellbeing application for Android featuring on-device camera pose guidance, Health Connect integration, and hardware-encrypted local databases.',
-    softwareVersion: '1.0.0-beta',
-    downloadUrl: `${siteConfig.url}/download`,
+    softwareVersion: '1.0.9',
+    downloadUrl: siteConfig.playStoreUrl,
     author: {
       '@type': 'Person',
       name: siteConfig.author,

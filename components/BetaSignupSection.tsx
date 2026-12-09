@@ -39,14 +39,14 @@ export function BetaSignupSection() {
       <div className="squircle-card p-8 sm:p-14 max-w-[1000px] mx-auto text-center">
         <div className="max-w-[760px] mx-auto space-y-6">
           <span className="text-xs font-semibold uppercase tracking-[0.14em] text-[var(--terracotta)] block">
-            Google Play Beta Program
+            Now Live on Google Play
           </span>
           <h2 className="font-serif text-3xl sm:text-5xl font-medium tracking-[-0.03em] text-[var(--ink)] leading-tight">
-            Try Thrivefold <span className="italic text-[var(--terracotta)]">on your phone.</span>
+            Install Thrivefold <span className="italic text-[var(--terracotta)]">on your phone.</span>
           </h2>
           <p className="text-base sm:text-lg text-[var(--ink-secondary)] leading-relaxed">
-            Thrivefold is available for Android testers on Google Play. Follow the 3 simple steps below
-            using the Gmail account linked to your Play Store.
+            Thrivefold is officially published on Google Play! Install directly in one tap, or follow
+            the optional 3-step beta track below if you want early access to pre-release builds.
           </p>
 
           {/* 3 Step Quick Grid - Flat Squircles, No Borders, No Shadows */}
@@ -94,20 +94,20 @@ export function BetaSignupSection() {
               href={siteConfig.playStoreUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="squircle-button inline-flex items-center justify-center gap-2 bg-stone-900 hover:bg-black text-white px-6 py-3.5 text-sm font-semibold transition-all active:scale-[0.98]"
+              className="squircle-button inline-flex items-center justify-center gap-2 bg-[var(--terracotta)] hover:bg-[var(--terracotta-hover)] text-white px-6 py-3.5 text-sm font-semibold transition-all active:scale-[0.98]"
             >
               <Smartphone className="w-4 h-4" />
-              <span>Open on Google Play</span>
+              <span>Install on Google Play</span>
               <ArrowUpRight className="w-4 h-4" />
             </a>
             <a
               href={siteConfig.playStoreBetaUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="squircle-button inline-flex items-center justify-center gap-2 bg-[var(--terracotta)] hover:bg-[var(--terracotta-hover)] text-white px-6 py-3.5 text-sm font-semibold transition-all active:scale-[0.98]"
+              className="squircle-button inline-flex items-center justify-center gap-2 bg-stone-900 hover:bg-black text-white px-6 py-3.5 text-sm font-semibold transition-all active:scale-[0.98]"
             >
               <CheckCircle2 className="w-4 h-4" />
-              <span>Accept Beta Invite</span>
+              <span>Early Access Beta</span>
               <ArrowUpRight className="w-4 h-4" />
             </a>
             <Link
