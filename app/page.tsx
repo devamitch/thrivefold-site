@@ -13,7 +13,6 @@ import { StepsBand } from '@/components/StepsBand'
 import { HardwareSecuritySpecs } from '@/components/HardwareSecuritySpecs'
 import { PrivacyTermsCovenantBand } from '@/components/PrivacyTermsCovenantBand'
 import { FaqSection } from '@/components/FaqSection'
-import { AdSenseSlot } from '@/components/AdSenseSlot'
 import { BetaSignupSection } from '@/components/BetaSignupSection'
 import { EcosystemDirectorySection } from '@/components/EcosystemDirectorySection'
 import { SiteFooter } from '@/components/SiteFooter'
@@ -159,8 +158,6 @@ export default function HomePage() {
 
           {/* Beta Testing Access */}
           <BetaSignupSection />
-
-          <AdSenseSlot slot="footer" className="mx-auto max-w-6xl px-6 py-4" />
         </div>
       </main>
       <SiteFooter />

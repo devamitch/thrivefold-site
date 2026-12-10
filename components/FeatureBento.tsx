@@ -1,4 +1,5 @@
 import { Activity, CalendarCheck, Dumbbell, Flame, Heart, Lock, Salad, ShieldCheck, Sparkles, Users } from 'lucide-react'
+import { AdSenseSlot } from '@/components/AdSenseSlot'
 
 const SPACES = [
   {
@@ -156,6 +157,8 @@ export function FeatureBento() {
             Protected by device Keystore encryption. Export your health records anytime in standardized HL7 FHIR or wipe everything in 1 tap.
           </p>
         </div>
+
+        <AdSenseSlot slot="home" variant="card" className="md:col-span-4" />
       </div>
     </section>
   )
